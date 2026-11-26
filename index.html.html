@@ -1,0 +1,1911 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia de Admissão TOTVS — FAQ Oficial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #005696;
+      --primary-dark: #003e6d;
+      --primary-light: #e8f4fc;
+      --accent: #00a4e4;
+      --text-main: #1f2937;
+      --text-muted: #6b7280;
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --border-color: #e5e7eb;
+      --warning-bg: #fffbeb;
+      --warning-border: #fcd34d;
+      --warning-text: #92400e;
+      --danger-bg: #fef2f2;
+      --danger-border: #fca5a5;
+      --danger-text: #991b1b;
+      --info-bg: #eff6ff;
+      --info-border: #93c5fd;
+      --info-text: #1e40af;
+      --success-bg: #ecfdf5;
+      --success-border: #6ee7b7;
+      --success-text: #065f46;
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* HEADER */
+    header {
+      background-color: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .header-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.5px;
+    }
+
+    .brand-badge {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.6rem;
+      border-radius: 9999px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .search-wrapper {
+      position: relative;
+      flex: 1;
+      max-width: 480px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 0.6rem 1rem 0.6rem 2.6rem;
+      font-size: 0.9rem;
+      border: 1px solid var(--border-color);
+      border-radius: 9999px;
+      background: var(--bg-page);
+      color: var(--text-main);
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      background: #fff;
+      box-shadow: 0 0 0 3px rgba(0, 164, 228, 0.15);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 0.9rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+      font-size: 0.95rem;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(135deg, #003e6d 0%, #005696 60%, #0077b6 100%);
+      color: #ffffff;
+      padding: 3rem 1.5rem 2.75rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.85rem;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .hero-title {
+      font-size: 2.25rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 0.85rem;
+    }
+
+    .hero-title span {
+      color: #7dd3fc;
+    }
+
+    .hero-text {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #e0f2fe;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+    }
+
+    .hero-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.45rem;
+      color: #fff;
+    }
+
+    .hero-card p {
+      font-size: 0.88rem;
+      color: #bae6fd;
+      margin-bottom: 1.1rem;
+    }
+
+    .support-box {
+      background: #ffffff;
+      color: var(--text-main);
+      padding: 0.9rem 1.15rem;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .support-box-icon {
+      font-size: 1.65rem;
+      line-height: 1;
+    }
+
+    .support-box-title {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .support-box-desc {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    /* QUICK FILTER PILLS BAR */
+    .quick-filters-bar {
+      background: #f1f5f9;
+      border-bottom: 1px solid var(--border-color);
+      padding: 0.75rem 1.5rem;
+    }
+
+    .quick-filters-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .quick-filter-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-right: 0.25rem;
+    }
+
+    .filter-pill {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* SEGMENT TABS */
+    .journey-nav {
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-color);
+      position: sticky;
+      top: 60px;
+      z-index: 40;
+    }
+
+    .journey-tabs {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 0.5rem;
+      padding: 0.5rem 1.5rem 0;
+      overflow-x: auto;
+    }
+
+    .tab-btn {
+      padding: 0.85rem 1.4rem;
+      font-size: 0.94rem;
+      font-weight: 600;
+      background: transparent;
+      border: none;
+      border-bottom: 3px solid transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      color: var(--primary);
+    }
+
+    .tab-btn.active {
+      color: var(--primary);
+      border-bottom-color: var(--primary);
+    }
+
+    /* MAIN LAYOUT */
+    .content-container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    /* SIDEBAR / TOC */
+    .sidebar {
+      background: var(--bg-surface);
+      border-radius: var(--radius-md);
+      padding: 1.25rem;
+      border: 1px solid var(--border-color);
+      position: sticky;
+      top: 130px;
+      max-height: calc(100vh - 150px);
+      overflow-y: auto;
+    }
+
+    .sidebar-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .toc-list {
+      list-style: none;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 0.45rem 0.75rem;
+      font-size: 0.86rem;
+      color: var(--text-main);
+      text-decoration: none;
+      border-radius: var(--radius-sm);
+      transition: all 0.15s ease;
+      line-height: 1.4;
+      margin-bottom: 2px;
+    }
+
+    .toc-link:hover {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .sidebar-footer-note {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-color);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* INTERACTIVE CHECKLIST BANNER */
+    .checklist-card {
+      background: linear-gradient(to right, #ffffff, #f0f9ff);
+      border: 1px solid #bae6fd;
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .checklist-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.75rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .checklist-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .checklist-progress {
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+    }
+
+    .checklist-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 1rem;
+    }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.65rem;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      background: #ffffff;
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-color);
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: all 0.15s ease;
+    }
+
+    .check-item:hover {
+      border-color: var(--accent);
+    }
+
+    .check-item input[type="checkbox"] {
+      margin-top: 0.2rem;
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    .check-item.checked {
+      background: #f0fdf4;
+      border-color: #86efac;
+      color: #166534;
+      text-decoration: line-through;
+    }
+
+    /* VISUAL NOTICE BANNER (COMUNICADO ILUSTRADO) */
+    .visual-notice-banner {
+      background: linear-gradient(135deg, #003e6d 0%, #005696 55%, #0077b6 100%);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem 2rem;
+      margin-bottom: 2rem;
+      color: #ffffff;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1.75rem;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .visual-notice-banner::after {
+      content: "";
+      position: absolute;
+      right: -40px;
+      top: -40px;
+      width: 180px;
+      height: 180px;
+      background: radial-gradient(circle, rgba(125, 211, 252, 0.18) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .visual-notice-graphic {
+      width: 112px;
+      height: 112px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      backdrop-filter: blur(6px);
+    }
+
+    .visual-notice-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: #38bdf8;
+      color: #002b4d;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 0.25rem 0.7rem;
+      border-radius: 9999px;
+      margin-bottom: 0.65rem;
+    }
+
+    .visual-notice-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 0.55rem;
+      line-height: 1.3;
+    }
+
+    .visual-notice-text {
+      font-size: 0.92rem;
+      color: #e0f2fe;
+      line-height: 1.6;
+      margin-bottom: 0.6rem;
+    }
+
+    .visual-notice-text:last-child {
+      margin-bottom: 0;
+    }
+
+    .visual-notice-highlight {
+      background: rgba(255, 255, 255, 0.12);
+      border-left: 3px solid #7dd3fc;
+      padding: 0.65rem 0.9rem;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.9rem;
+      color: #ffffff;
+      margin-top: 0.75rem;
+    }
+
+    @media (max-width: 680px) {
+      .visual-notice-banner {
+        grid-template-columns: 1fr;
+        text-align: left;
+        padding: 1.4rem;
+      }
+      .visual-notice-graphic {
+        width: 76px;
+        height: 76px;
+      }
+    }
+
+    /* TIMELINE */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.85rem;
+      margin-top: 0.75rem;
+    }
+
+    .timeline-step {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem;
+      position: relative;
+    }
+
+    .timeline-badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      background: var(--primary);
+      color: #fff;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.4rem;
+    }
+
+    .timeline-step h4 {
+      font-size: 0.9rem;
+      margin-bottom: 0.3rem;
+      color: var(--text-main);
+    }
+
+    .timeline-step p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* MAIN SECTIONS */
+    .tab-panel {
+      display: none;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    .faq-category {
+      background: var(--bg-surface);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+      margin-bottom: 2rem;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .category-header {
+      background: #f1f5f9;
+      padding: 1.15rem 1.5rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .category-title {
+      font-size: 1.22rem;
+      font-weight: 700;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .category-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .accordion-item:last-child {
+      border-bottom: none;
+    }
+
+    .accordion-header {
+      width: 100%;
+      text-align: left;
+      padding: 1.1rem 1.5rem;
+      background: none;
+      border: none;
+      font-size: 0.97rem;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      transition: background 0.15s ease;
+    }
+
+    .accordion-header:hover {
+      background: #f8fafc;
+      color: var(--primary);
+    }
+
+    .accordion-header .chevron {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      transition: transform 0.2s ease;
+    }
+
+    .accordion-item.open .accordion-header {
+      background: #f8fafc;
+      color: var(--primary);
+    }
+
+    .accordion-item.open .chevron {
+      transform: rotate(180deg);
+    }
+
+    .accordion-body {
+      display: none;
+      padding: 0 1.5rem 1.5rem;
+      font-size: 0.92rem;
+      color: #374151;
+      line-height: 1.65;
+    }
+
+    .accordion-item.open .accordion-body {
+      display: block;
+    }
+
+    /* TEMPLATE BOX + COPY BUTTON */
+    .template-box {
+      background: #f8fafc;
+      border: 1px dashed #94a3b8;
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.15rem;
+      margin: 0.85rem 0;
+      font-size: 0.86rem;
+      color: #1e293b;
+      position: relative;
+    }
+
+    .template-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .template-label {
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--primary);
+      letter-spacing: 0.4px;
+    }
+
+    .copy-btn {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 5px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: background 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: var(--primary-dark);
+    }
+
+    .copy-btn.copied {
+      background: #059669;
+    }
+
+    .copy-inline-btn {
+      background: var(--primary-light);
+      color: var(--primary);
+      border: 1px solid #bae6fd;
+      border-radius: 4px;
+      padding: 0.15rem 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-left: 0.35rem;
+      transition: all 0.15s ease;
+    }
+
+    .copy-inline-btn:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* CALLOUT BOXES (ASIDES) */
+    .callout {
+      margin: 0.85rem 0;
+      padding: 0.85rem 1.1rem;
+      border-radius: var(--radius-sm);
+      display: flex;
+      gap: 0.75rem;
+      align-items: flex-start;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    .callout-icon {
+      font-size: 1.1rem;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+
+    .callout-warning {
+      background: var(--warning-bg);
+      border-left: 4px solid var(--warning-border);
+      color: var(--warning-text);
+    }
+
+    .callout-danger {
+      background: var(--danger-bg);
+      border-left: 4px solid var(--danger-border);
+      color: var(--danger-text);
+    }
+
+    .callout-info {
+      background: var(--info-bg);
+      border-left: 4px solid var(--info-border);
+      color: var(--info-text);
+    }
+
+    .callout-success {
+      background: var(--success-bg);
+      border-left: 4px solid var(--success-border);
+      color: var(--success-text);
+    }
+
+    /* DATA TABLES */
+    .table-container {
+      margin: 1rem 0;
+      overflow-x: auto;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-sm);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      text-align: left;
+    }
+
+    th {
+      background: #f1f5f9;
+      padding: 0.65rem 0.85rem;
+      font-weight: 700;
+      color: #334155;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    td {
+      padding: 0.65rem 0.85rem;
+      border-bottom: 1px solid var(--border-color);
+      color: #475569;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:nth-child(even) {
+      background: #fafafa;
+    }
+
+    /* STEP LIST */
+    .step-list {
+      list-style: none;
+      counter-reset: step-counter;
+      margin: 1rem 0;
+    }
+
+    .step-list li {
+      counter-increment: step-counter;
+      position: relative;
+      padding-left: 2.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .step-list li::before {
+      content: counter(step-counter);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1.6rem;
+      height: 1.6rem;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    ul.styled-list {
+      margin: 0.5rem 0 0.75rem 1.25rem;
+    }
+
+    ul.styled-list li {
+      margin-bottom: 0.35rem;
+    }
+
+    /* NO RESULTS */
+    .no-results {
+      display: none;
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+      background: var(--bg-surface);
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+    }
+
+    .no-results-icon {
+      font-size: 2.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .no-results p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 3rem 1.5rem;
+      margin-top: 4rem;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1.15rem;
+    }
+
+    .footer-brand {
+      color: #fff;
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+
+    .footer-text {
+      max-width: 640px;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+      .content-container {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        display: none;
+      }
+      .timeline-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .timeline-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="brand">
+        TOTVS <span class="brand-badge">Pré-Admissão</span>
+      </a>
+      <div class="search-wrapper" role="search">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" class="search-input" placeholder="Buscar: dependentes, Digte, VT, declaração, prazo..." aria-label="Buscar na FAQ">
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-container">
+      <div>
+        <span class="hero-badge">Sua jornada começa aqui! 🍾</span>
+        <h1 class="hero-title">Boas-vindas à <span>TOTVS!</span></h1>
+        <p class="hero-text">
+          Você está perto de fazer parte da maior empresa de tecnologia do Brasil! Este guia interativo reúne todas as regras, modelos prontos e dicas para você concluir seu pré-onboarding sem erros ou atrasos na data de início.
+        </p>
+      </div>
+      <div class="hero-card">
+        <h3>Precisa de apoio?</h3>
+        <p>Use a barra de busca ou os filtros rápidos abaixo. Caso sua situação seja muito específica, acione o recrutador que acompanha seu processo.</p>
+        <div class="support-box">
+          <div class="support-box-icon">🤝</div>
+          <div>
+            <div class="support-box-title">Atração e Seleção TOTVS</div>
+            <div class="support-box-desc">Consulte este guia antes de iniciar o portal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK SITUATION FILTERS -->
+  <div class="quick-filters-bar">
+    <div class="quick-filters-container">
+      <span class="quick-filter-label">Atalhos Rápidos:</span>
+      <button class="filter-pill active" data-filter="all">📋 Ver Tudo</button>
+      <button class="filter-pill" data-filter="dependentes">👨‍👩‍👧 Tenho Dependentes</button>
+      <button class="filter-pill" data-filter="terceiros-end">🏠 Endereço em Nome de Terceiros</button>
+      <button class="filter-pill" data-filter="digte">⚠️ Erros na Digte / Leitura</button>
+      <button class="filter-pill" data-filter="vt">🚌 Vale-Transporte</button>
+      <button class="filter-pill" data-filter="contrato">✍️ Contrato / Datas</button>
+    </div>
+  </div>
+
+  <!-- JOURNEY NAVIGATION TABS -->
+  <nav class="journey-nav" aria-label="Navegação por tipo de contratação">
+    <div class="journey-tabs">
+      <button class="tab-btn active" data-tab="tab-clt">
+        👔 Sou CLT
+      </button>
+      <button class="tab-btn" data-tab="tab-estagiario">
+        🎓 Sou Estagiário / Aprendiz
+      </button>
+      <button class="tab-btn" data-tab="tab-terceiro">
+        🔄 Transição de Terceiro para TOTVS
+      </button>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTAINER -->
+  <div class="content-container">
+    
+    <!-- SIDEBAR / TOC -->
+    <aside class="sidebar" aria-label="Sumário da seção">
+      <p class="sidebar-title">Nesta Página</p>
+      <ul class="toc-list" id="dynamicToc"></ul>
+      <div class="sidebar-footer-note">
+        ⏱️ <strong>Lembrete:</strong> Separe todos os documentos antes de abrir o link do portal para não estourar o prazo de <strong>4 horas</strong> até a selfie.
+      </div>
+    </aside>
+
+    <!-- CONTENT PANELS -->
+    <main>
+
+      <!-- INTERACTIVE PRE-PORTAL CHECKLIST -->
+      <div class="checklist-card" id="preChecklist">
+        <div class="checklist-header">
+          <div class="checklist-title">✅ Checklist: Prepare-se ANTES de abrir o portal Digte</div>
+          <span class="checklist-progress" id="checklistCounter">0 de 7 prontos</span>
+        </div>
+        <p class="checklist-subtitle">Marque os itens abaixo antes de iniciar o preenchimento para evitar reprovação automática ou expiração do tempo:</p>
+        <div class="checklist-grid">
+          <label class="check-item"><input type="checkbox" class="prep-check"> <span>RG ou CIN original fora do plástico, frente e verso legíveis</span></label>
+          <label class="check-item"><input type="checkbox" class="prep-check"> <span>Comprovante de Situação Cadastral do CPF (site da Receita, emitido há &lt; 90 dias)</span></label>
+          <label class="check-item"><input type="checkbox" class="prep-check"> <span>Comprovante de endereço (&lt; 90 dias) + Declaração assinada (se em nome de terceiros)</span></label>
+          <label class="check-item"><input type="checkbox" class="prep-check"> <span>Extrato completo da CTPS Digital em PDF (ou fotos da CTPS física)</span></label>
+          <label class="check-item"><input type="checkbox" class="prep-check"> <span>CPF, Certidão e Carteira de Vacinação dos dependentes elegíveis</span></label>
+          <label class="check-item"><input type="checkbox" class="prep-check"> <span>Título de Eleitor (frente e verso) ou PDF do e-Título, contendo o QR Code e os dados eleitorais atualizados</span></label>
+          <label class="check-item"><input type="checkbox" class="prep-check"> <span>Acesso ao computador (preferencialmente guia anônima) com boa iluminação para selfie</span></label>
+        </div>
+      </div>
+
+      <!-- COMUNICADO VISUAL: CONFERÊNCIA E EXAME ADMISSIONAL -->
+      <div class="visual-notice-banner" role="region" aria-label="Comunicado sobre conferência de documentos e exame admissional">
+        <div class="visual-notice-graphic" aria-hidden="true">
+          <svg width="68" height="68" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="6" width="34" height="44" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+            <rect x="16" y="14" width="16" height="3.5" rx="1.75" fill="#005696"/>
+            <rect x="16" y="21" width="22" height="3" rx="1.5" fill="#94A3B8"/>
+            <rect x="16" y="27" width="20" height="3" rx="1.5" fill="#94A3B8"/>
+            <rect x="16" y="33" width="14" height="3" rx="1.5" fill="#94A3B8"/>
+            <circle cx="44" cy="44" r="14" fill="#10B981" stroke="#003E6D" stroke-width="3"/>
+            <path d="M38 44.2L42.2 48.4L50.5 40" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <span class="visual-notice-tag">📢 Comunicado Importante • Próximos Passos</span>
+          <h3 class="visual-notice-title">O que acontece após o envio dos seus documentos?</h3>
+          <p class="visual-notice-text">
+            Após o envio de todos os documentos, realizaremos a <strong>conferência das informações e da documentação encaminhada</strong>. Caso seja identificada alguma pendência ou necessidade de ajuste, entraremos em contato para orientar sobre a correção.
+          </p>
+          <div class="visual-notice-highlight">
+            🩺 <strong>Próxima etapa:</strong> Estando toda a documentação correta e completa, você seguirá para o <strong>agendamento e a realização do exame admissional</strong>.
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= CLT TAB ================= -->
+      <div class="tab-panel active" id="tab-clt">
+
+        <!-- Cronograma Visual -->
+        <section class="faq-category" id="clt-cronograma">
+          <div class="category-header">
+            <h2 class="category-title">🗓️ Linha do Tempo: Como funciona até o seu 1º dia</h2>
+            <p class="category-desc">Entenda cada fase entre o envio dos documentos e a assinatura do contrato</p>
+          </div>
+          <div style="padding: 1.25rem 1.5rem;">
+            <div class="timeline-grid">
+              <div class="timeline-step">
+                <span class="timeline-badge">Passo 1</span>
+                <h4>Portal Digital</h4>
+                <p>Você tem <strong>4h</strong> para chegar à selfie e <strong>48h</strong> para subir todos os arquivos no portal.</p>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-badge">Passo 2</span>
+                <h4>Exame ASO</h4>
+                <p>Agendamento enviado por e-mail pelo ATS. Fique atento à caixa de SPAM.</p>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-badge">Passo 3</span>
+                <h4>Validação & Contrato</h4>
+                <p>ADM de Gente valida seus arquivos e envia o contrato via <strong>DocuSign</strong> perto do início.</p>
+              </div>
+              <div class="timeline-step">
+                <span class="timeline-badge">Passo 4</span>
+                <h4>Boas-vindas</h4>
+                <p>Até <strong>1 dia útil antes</strong> da admissão, o time de Onboarding envia os detalhes do Dia 1.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        
+        <!-- Categoria 1: Antes de Começar e Erros Comuns -->
+        <section class="faq-category" id="clt-antes">
+          <div class="category-header">
+            <h2 class="category-title">🏁 O que você precisa saber antes de começar (e como evitar erros)</h2>
+            <p class="category-desc">Prazos, dicas para a plataforma Digte, sobreposição de contratos e regras gerais</p>
+          </div>
+
+          <div class="accordion-item" data-tags="digte">
+            <button class="accordion-header">
+              <span>⏱️ Como funciona o prazo de 4 horas e 48 horas no portal?</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>O relógio do <strong>TOTVS Admissão Digital (Digte)</strong> funciona em duas etapas:</p>
+              <ul class="styled-list">
+                <li><strong>4 horas:</strong> Contadas a partir do momento em que você clica para iniciar o preenchimento, você tem até 4 horas para avançar pelas telas iniciais e concluir a etapa de <strong>"Foto Pessoal (Selfie)"</strong>.</li>
+                <li><strong>48 horas:</strong> Prazo total para anexar e finalizar o envio de toda a documentação restante.</li>
+              </ul>
+              <div class="callout callout-info">
+                <span class="callout-icon">💡</span>
+                <div><strong>E se o tempo de 4h expirar ou a tela travar?</strong> Não se preocupe, você não perde a vaga! Feche a aba, limpe o cache ou abra o link novamente em uma <strong>janela anônima no computador</strong>. Caso o link apareça como expirado, acione seu recrutador para reativação.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="digte">
+            <button class="accordion-header">
+              <span>🚨 Erros na Digte / Leitura Automática (Nome da mãe, RG, baixa qualidade)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>A plataforma utiliza leitura automática (OCR) para conferir seus documentos. Para evitar que o sistema recuse seus arquivos ou que o time de ADM de Gente precise devolver pendências perto do seu início, siga estas regras:</p>
+              <ul class="styled-list">
+                <li><strong>Nome da mãe não reconhece no RG:</strong> Verifique se a imagem não está cortada, com reflexo de luz ou dentro do plástico protetor. Envie frente e verso bem enquadrados. Se mesmo com foto nítida o OCR não ler, avance se o sistema permitir ou tire print da tela de erro e envie ao recrutador.</li>
+                <li><strong>Tipo de documento selecionado:</strong> Se você marcou <strong>RG</strong> no formulário, envie o RG estadual. Se marcou <strong>CIN</strong>, envie a nova Carteira de Identidade Nacional. Divergências causam recusa automática.</li>
+                <li><strong>Qualidade e Tamanho:</strong> Evite fotos escuras, tremidas ou prints cortados. O arquivo deve ter até <strong>5MB</strong>.</li>
+                <li><strong>Instabilidade no celular:</strong> Se a câmera ou o upload travar no celular/tablet, acesse pelo <strong>navegador do computador em guia anônima</strong>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>🩺 ASO (Atestado de Saúde Ocupacional)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <div class="callout callout-warning">
+                <span class="callout-icon">⚠️</span>
+                <div><strong>Passo Obrigatório:</strong> Fique atento ao e-mail cadastrado no ATS - TOTVS Atração de Talentos (verifique sempre a caixa de <strong>SPAM</strong>). O exame admissional precisa ser realizado antes da sua data de início. Se não tiver mais acesso ao e-mail informado na candidatura, avise seu recrutador imediatamente.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="contrato">
+            <button class="accordion-header">
+              <span>📅 Minha empresa anterior colocou minha data de saída no mesmo dia do meu início na TOTVS. Tem problema?</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <div class="callout callout-danger">
+                <span class="callout-icon">⚠️</span>
+                <div>
+                  <strong>Atenção — Risco de Bloqueio no eSocial:</strong> Pela legislação trabalhista e regras do eSocial, <strong>não pode haver sobreposição de vínculos CLT ativos na mesma data</strong> (por exemplo: data de desligamento na empresa anterior em 05/10 e admissão na TOTVS também em 05/10), mesmo que você já tenha encerrado suas atividades ou devolvido equipamentos na sexta-feira anterior.
+                </div>
+              </div>
+              <p><strong>O que fazer:</strong></p>
+              <ul class="styled-list">
+                <li>Solicite imediatamente ao RH da empresa anterior a retificação da data de baixa para, no máximo, <strong>um dia antes</strong> do seu início na TOTVS; ou</li>
+                <li>Informe imediatamente o seu recrutador da TOTVS para que o time de <strong>ADM de Gente</strong> avalie o impacto e ajuste sua data de admissão, se necessário.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>⚠️ Documentos Desatualizados ou Alteração de Nome (Casamento/Divórcio)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Caso algum documento esteja vencido ou desatualizado, informe o recrutador imediatamente. O envio de dados divergentes posterga sua admissão.</p>
+              <div class="callout callout-info">
+                <span class="callout-icon">ℹ️</span>
+                <div><strong>Exemplo:</strong> Se você alterou seu estado civil e mudou o nome no cadastro da Receita Federal (CPF) e no INSS, precisará atualizar todos os demais documentos (RG, Título, etc.). Se todos os documentos mantiverem o mesmo nome, pode seguir normalmente.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Categoria 2: Dependentes e Planos de Saúde -->
+        <section class="faq-category" id="clt-dependentes">
+          <div class="category-header">
+            <h2 class="category-title">👨‍👩‍👧 Dependentes, Planos de Saúde, Odonto e Valores</h2>
+            <p class="category-desc">Regras de elegibilidade, prazo único sem carência, coparticipação e documentos exigidos</p>
+          </div>
+
+          <div class="accordion-item" data-tags="dependentes">
+            <button class="accordion-header">
+              <span>✅ Quem pode ser incluído como dependente nos planos?</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Antes de cadastrar dependentes no formulário geral, confira se eles atendem aos critérios de elegibilidade das operadoras:</p>
+              <div class="table-container">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Grau de Parentesco</th>
+                      <th>Regra de Elegibilidade</th>
+                      <th>Documentos Obrigatórios</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Cônjuge / Companheiro(a)</strong></td>
+                      <td>Casamento civil ou União Estável formalizada</td>
+                      <td>CPF + Certidão de Casamento ou Escritura Pública de União Estável</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Filhos(as) / Enteados(as) menores</strong></td>
+                      <td>Até 21 anos incompletos (ou conforme regra específica da carta proposta)</td>
+                      <td>CPF + Certidão de Nascimento + <strong>Carteira de Vacinação</strong> (para crianças)</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Filhos(as) universitários</strong></td>
+                      <td>De 21 até 24 anos, <strong>desde que estejam cursando Ensino Superior (Graduação)</strong></td>
+                      <td>CPF + Certidão de Nascimento + <strong>Comprovante de Matrícula ativo em Graduação</strong></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="callout callout-danger">
+                <span class="callout-icon">❌</span>
+                <div><strong>Atenção:</strong> Filhos maiores de idade que <strong>não estejam cursando graduação</strong> não são elegíveis como dependentes. O cadastro indevido gera pendência e atrasa a ativação do benefício.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="dependentes">
+            <button class="accordion-header">
+              <span>🚨 Prazo Único de Inclusão (Sem Carência) e Espelhamento</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <div class="callout callout-danger">
+                <span class="callout-icon">🚨</span>
+                <div>
+                  <strong>Prazo Único:</strong> A inclusão de dependentes para Assistência Médica e Odontológica deve ser feita <strong>exclusivamente no ato do preenchimento</strong> do portal TOTVS Admissão Digital.<br><br>
+                  <strong>Sem Carência:</strong> Inclusões solicitadas após a finalização do portal só poderão ser feitas na janela anual da corretora MDS (sem data fixa) e estarão sujeitas a carência.
+                </div>
+              </div>
+              <ul class="styled-list">
+                <li><strong>Cadastro duplo no portal:</strong> Primeiro cadastre a pessoa na aba de <strong>Dependentes no Formulário Geral</strong> (mesmo que ela não seja dependente de Imposto de Renda) para que ela apareça disponível na etapa de Benefícios.</li>
+                <li><strong>Espelhamento obrigatório:</strong> Os dependentes devem obrigatoriamente aderir ao mesmo plano escolhido pelo titular.</li>
+                <li><strong>Prazo de ativação:</strong> Até <strong>5 dias úteis</strong> após a admissão (desde que você não tenha outro plano ativo em operadora concorrente sem baixa e que todos os documentos estejam corretos).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="dependentes">
+            <button class="accordion-header">
+              <span>💰 Valores de Plano de Saúde para Dependentes e Coparticipação</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>As condições comerciais, mensalidades por faixa etária/plano e regras de coparticipação variam conforme o pacote previsto na sua <strong>Carta Proposta</strong>:</p>
+              <ul class="styled-list">
+                <li><strong>Onde consultar os valores exatos:</strong> Verifique o resumo de benefícios enviado junto à sua Carta Oferta ou consulte a tabela vigente da corretora parceira (<strong>MDS</strong>) disponibilizada no próprio portal de admissão na etapa de escolha de benefícios.</li>
+                <li><strong>Como funciona a coparticipação:</strong> Nos planos com coparticipação, além da eventual mensalidade do dependente, há um percentual ou valor fixo cobrado em folha de pagamento apenas quando houver utilização (consultas, exames ou pronto-socorro), respeitando o teto mensal da política TOTVS.</li>
+                <li><strong>Dúvidas de cálculo antes de finalizar:</strong> Caso os valores não estejam visíveis na tela de seleção do portal, acione seu recrutador antes de concluir a etapa de benefícios.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Categoria 3: Passo a Passo Documentos no Portal -->
+        <section class="faq-category" id="clt-etapas">
+          <div class="category-header">
+            <h2 class="category-title">💻 No Portal de Admissão: Guia de Documentos por Etapa</h2>
+            <p class="category-desc">Regras específicas para cada upload para evitar devolução pelo ADM de Gente</p>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>1. Início / Aceite da Carta Oferta / Aceite LGPD / Formulário Geral</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>O aceite da proposta e da LGPD libera o formulário cadastral. Preencha todos os campos com atenção:</p>
+              <div class="callout callout-warning">
+                <span class="callout-icon">⚠️</span>
+                <div><strong>Naturalidade:</strong> Preencha exatamente igual ao que está escrito no seu RG ou CIN original (cidade de nascimento).</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>2. Escolaridade (Diploma ou Declaração de Matrícula)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Se a escolaridade pré-cadastrada estiver divergente do seu comprovante, peça a alteração ao recrutador antes de enviar.</p>
+              <ul class="styled-list">
+                <li><strong>Formação concluída:</strong> Diploma ou Certificado de Conclusão do grau exigido para a vaga.</li>
+                <li><strong>Formação em andamento:</strong> Comprovante de matrícula do semestre atual (emitido nos últimos 30 dias).</li>
+              </ul>
+              <div class="callout callout-danger">
+                <span class="callout-icon">❌</span>
+                <div><strong>Não aceito:</strong> Histórico escolar/acadêmico não substitui diploma nem declaração de matrícula.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="digte">
+            <button class="accordion-header">
+              <span>3. Identidade (RG ou CIN) e Foto Pessoal (3x4)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <ul class="styled-list">
+                <li><strong>RG / CIN:</strong> Envie o documento original completo (frente e verso), legível e fora do plástico. <strong>CNH não é aceita</strong> nesta etapa.</li>
+                <li><strong>Foto Pessoal:</strong> Estilo 3x4 (rosto de frente, sem boné/óculos escuros, fundo neutro e boa iluminação). Lembre-se do prazo de <strong>4 horas</strong> desde o início do preenchimento para concluir esta foto.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="terceiros-end">
+            <button class="accordion-header">
+              <span>4. Comprovante de Endereço + Modelo de Declaração de Residência</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p><strong>Aceitos (emitidos há no máximo 90 dias, com CEP legível):</strong> Conta de Água, Luz, Internet Residencial ou Contrato de Locação.</p>
+              <div class="callout callout-danger">
+                <span class="callout-icon">❌</span>
+                <div><strong>Não aceitamos:</strong> Boletos de aluguel, condomínio, fatura de cartão de crédito ou extratos bancários.</div>
+              </div>
+              
+              <p style="margin-top:0.75rem;"><strong>Comprovante no nome de pais, cônjuge ou proprietário?</strong> Anexe a conta <strong>junto</strong> com a declaração abaixo preenchida e assinada (de próprio punho ou assinatura digital Gov.br):</p>
+
+              <div class="template-box">
+                <div class="template-header">
+                  <span class="template-label">📄 Modelo Pronto — Declaração de Residência</span>
+                  <button class="copy-btn" onclick="copyText('declaracaoTexto', this)">📋 Copiar Modelo</button>
+                </div>
+                <div id="declaracaoTexto" style="white-space: pre-line; font-family: inherit;">DECLARAÇÃO DE RESIDÊNCIA
+
+Eu, [NOME COMPLETO DO TITULAR DA CONTA], inscrito(a) no CPF sob o nº [CPF DO TITULAR], portador(a) do RG nº [RG DO TITULAR], DECLARO, para os devidos fins de comprovação de residência junto à TOTVS S.A., que [SEU NOME COMPLETO], inscrito(a) no CPF sob o nº [SEU CPF], reside no imóvel situado à [ENDEREÇO COMPLETO, NÚMERO, COMPLEMENTO, BAIRRO, CIDADE/UF], CEP [00000-000], conforme comprovante anexo em meu nome.
+
+Por ser verdade, firmo a presente declaração.
+
+[Cidade/UF], [Dia] de [Mês] de [Ano].
+
+________________________________________________
+Assinatura do Titular da Conta (ou assinatura via Gov.br)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>5. Conta Itaú (Carta Salário vs. Conta Corrente pelo App) e Comprovante Bancário</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>A <strong>Carta de Abertura de Conta Salário</strong> só aparece se você informou não ter conta no Itaú e serve apenas para abertura presencial na agência.</p>
+              <div class="callout callout-success">
+                <span class="callout-icon">🏦</span>
+                <div>
+                  <strong>Opção mais rápida (100% digital):</strong> Abra uma conta corrente comum direto pelo <strong>App do Itaú</strong> (dispensa a carta) e vincule o CNPJ da TOTVS no aplicativo para ter isenção de mensalidade e tarifas:<br>
+                  <strong>CNPJ TOTVS:</strong> <code id="cnpjTotvs">53.113.791/0001-22</code>
+                  <button class="copy-inline-btn" onclick="copyText('cnpjTotvs', this)">Copiar CNPJ</button>
+                </div>
+              </div>
+              <p>Na etapa de <strong>Comprovante Bancário</strong>, anexe o print do perfil da sua conta no App Itaú (mostrando agência e conta) ou o comprovante da conta salário entregue pelo banco.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>6. CPF (Receita Federal), CTPS Digital/Física e PIS/NIT/NIS</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <ul class="styled-list">
+                <li><strong>CPF:</strong> Print ou PDF do <em>Comprovante de Situação Cadastral</em> emitido no site da Receita Federal nos últimos <strong>90 dias</strong>. (RG e CNH não substituem este comprovante).</li>
+                <li><strong>Carteira de Trabalho (CTPS):</strong> Baixe o extrato completo em PDF no <strong>App Carteira de Trabalho Digital</strong>. No campo <em>Número</em>, coloque os <strong>7 primeiros dígitos do CPF</strong>; no campo <em>Série</em>, os <strong>4 últimos dígitos</strong>. (Se tiver problema no Gov.br, regularize imediatamente ou use a CTPS física).</li>
+                <li><strong>PIS / NIT / NIS:</strong> Print extraído do App Carteira de Trabalho Digital (menu <em>Extrato CAGED</em>). Caso tenha duplicidade de PIS, regularize na Caixa Econômica para evitar bloqueio de FGTS.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>7. Reservista, Título de Eleitor, Certidão Civil e CNH</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <ul class="styled-list">
+                <li><strong>Reservista (Homens de 18 a 45 anos):</strong> Certificado de Reservista ou CDI definitivo. O <em>Comprovante de Alistamento</em> inicial <strong>não é aceito</strong>.</li>
+                <li><strong>Título de Eleitor (+18 anos):</strong> Foto frente e verso ou PDF do App <strong>e-Título</strong> contendo QR Code, zona, seção, data de emissão e quitação eleitoral.</li>
+                <li><strong>Certidão de Estado Civil:</strong> Nascimento (solteiros), Casamento, Averbação (divorciados) ou Escritura de União Estável. Digitalize a folha inteira e o verso (se houver carimbos/anotações).</li>
+                <li><strong>CNH (Opcional):</strong> Envie apenas se possuir e quiser registrar na base.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="vt">
+            <button class="accordion-header">
+              <span>8. Como preencher o Vale-Transporte (VT) corretamente</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Para evitar reprovação ou cálculo incorreto do seu itinerário, siga estas orientações ao preencher a tela de Vale-Transporte:</p>
+              <ol class="step-list">
+                <li><strong>Informe o trajeto completo (Ida e Volta):</strong> Cadastre todas as conduções utilizadas da sua residência até a unidade TOTVS e o retorno (ex.: Ônibus Municipal + Metrô/Trem).</li>
+                <li><strong>Atenção à integração tarifária:</strong> Se você utiliza Bilhete Único, BOM/TOP ou cartão integrado onde a segunda condução tem tarifa reduzida ou gratuita, selecione a opção de integração/tarifa correspondente para não duplicar o valor.</li>
+                <li><strong>Cálculo sobre mês cheio:</strong> O benefício é provisionado sobre o mês cheio (20+ dias úteis de folha) e possui desconto legal de <strong>6% sobre o salário base</strong>.</li>
+                <li><strong>Validação pós-contrato:</strong> Após a assinatura do contrato, o time de ADM de Gente valida suas rotas e envia um e-mail na semana da admissão para você confirmar os dados do itinerário.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>9. Previdência Privada (Prazo de 30 dias após admissão)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Benefício de coparticipação em que a TOTVS contribui junto com você. Você tem até <strong>30 dias após a admissão</strong> (recomendamos pedir nos primeiros 20 dias) para aderir. Caso perca esse prazo, só poderá aderir nas campanhas anuais divulgadas no TDW.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Categoria 4: Contrato DocuSign, Fretado e Onboarding -->
+        <section class="faq-category" id="clt-servicos">
+          <div class="category-header">
+            <h2 class="category-title">✍️ Assinatura do Contrato, Fretado SP e Primeiro Dia</h2>
+            <p class="category-desc">Retificação de dados no DocuSign, horários de ônibus fretado e boas-vindas</p>
+          </div>
+
+          <div class="accordion-item" data-tags="contrato">
+            <button class="accordion-header">
+              <span>✍️ Como assinar o contrato no DocuSign (e o que fazer se houver erro nos dados)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Após a aprovação dos documentos, seu contrato será enviado via <strong>DocuSign</strong> (e-mail e código de segurança via WhatsApp/SMS).</p>
+              <div class="callout callout-danger">
+                <span class="callout-icon">🚨</span>
+                <div>
+                  <strong>Encontrou um erro no contrato (ex.: dígito errado no RG, CPF ou endereço)?</strong><br>
+                  • <strong>Se ainda não assinou:</strong> Não assine com erro! Avise imediatamente seu recrutador informando qual campo está incorreto para que ADM de Gente emita uma versão corrigida.<br>
+                  • <strong>Se já assinou e percebeu o erro depois:</strong> Sinalize imediatamente o seu recrutador (com o print ou descrição exata da correção) para que ele acione o time de <strong>ADM de Gente</strong> e providencie o aditivo/retificação cadastral antes do fechamento da folha.
+                </div>
+              </div>
+              <div class="callout callout-info">
+                <span class="callout-icon">ℹ️</span>
+                <div><strong>Sobre dependentes no contrato:</strong> Por limitação de layout, o PDF do contrato exibe até 5 dependentes. Todos os demais cadastrados na etapa de Benefícios continuam ativos normalmente no sistema da TOTVS.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="vt">
+            <button class="accordion-header">
+              <span>🚌 Fretado TOTVS São Paulo (App OrbBus, Pontos e Tabelas de Horários)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p><strong>No 1º dia:</strong> Apresente seu RG e o e-mail de boas-vindas. No App <strong>OrbBus</strong>, use:</p>
+              <p style="margin: 0.4rem 0 0.85rem;">
+                Login: <code id="fretLogin">Fret@fret.com.br</code> <button class="copy-inline-btn" onclick="copyText('fretLogin', this)">Copiar</button> &nbsp;|&nbsp;
+                Senha: <code id="fretPass">Fretado@22</code> <button class="copy-inline-btn" onclick="copyText('fretPass', this)">Copiar</button>
+              </p>
+              
+              <div class="callout callout-info">
+                <span class="callout-icon">📍</span>
+                <div>
+                  <strong>Pontos de Embarque:</strong><br>
+                  • <strong>Metrô Santana:</strong> Rua Voluntários da Pátria, 1.935 (em frente à Drogaria São Paulo).<br>
+                  • <strong>Metrô Barra Funda:</strong> Av. Mário de Andrade, 664 (sentido Lapa, placa azul de fretado).<br>
+                  • <strong>Chegada na TOTVS:</strong> Av. Braz Leme, 1.020 (após o Sêneca Mall).
+                </div>
+              </div>
+
+              <h4 style="margin: 1rem 0 0.5rem; color: var(--primary);">Linha Santana (Segunda a Sexta)</h4>
+              <div class="table-container">
+                <table>
+                  <thead>
+                    <tr><th>Período</th><th>Saída Estação</th><th>Chegada TOTVS</th><th>Saída TOTVS</th><th>Chegada Estação</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Manhã</td><td>07:20</td><td>07:35</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>07:50</td><td>08:10</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>08:20</td><td>08:40</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>08:50</td><td>09:10</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>09:20</td><td>09:35</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>09:50</td><td>10:10</td><td>-</td><td>-</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>17:40</td><td>18:05</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>18:15</td><td>18:35</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>18:50</td><td>19:15</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>19:25</td><td>19:45</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>20:00</td><td>20:15</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h4 style="margin: 1.25rem 0 0.5rem; color: var(--primary);">Linha Barra Funda (Segunda a Sexta)</h4>
+              <div class="table-container">
+                <table>
+                  <thead>
+                    <tr><th>Período</th><th>Saída Estação</th><th>Chegada TOTVS</th><th>Saída TOTVS</th><th>Chegada Estação</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Manhã</td><td>07:10</td><td>07:25</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>07:45</td><td>08:05</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>08:00</td><td>08:25</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>08:30</td><td>08:45</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>09:00</td><td>09:20</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>09:25</td><td>09:40</td><td>-</td><td>-</td></tr>
+                    <tr><td>Manhã</td><td>09:45</td><td>10:05</td><td>-</td><td>-</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>17:30</td><td>17:45</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>17:55</td><td>18:15</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>18:15</td><td>18:30</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>18:30</td><td>18:50</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>19:00</td><td>19:20</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>19:25</td><td>19:40</td></tr>
+                    <tr><td>Tarde</td><td>-</td><td>-</td><td>19:50</td><td>20:05</td></tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h4 style="margin: 1.25rem 0 0.5rem; color: var(--primary);">Ônibus de Apoio / Alternativos (Terça, Quarta e Quinta)</h4>
+              <div class="table-container">
+                <table>
+                  <thead>
+                    <tr><th>Linha</th><th>Saída Estação</th><th>Chegada TOTVS</th><th>Saída TOTVS</th><th>Chegada Estação</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Barra Funda</td><td>07:30</td><td>07:45</td><td>17:30</td><td>18:10</td></tr>
+                    <tr><td>Barra Funda</td><td>08:45</td><td>09:00</td><td>19:20</td><td>19:35</td></tr>
+                    <tr><td>Santana</td><td>08:00</td><td>08:20</td><td>18:30</td><td>18:50</td></tr>
+                    <tr><td>Santana</td><td>09:10</td><td>09:25</td><td>19:50</td><td>20:10</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>🎉 Boas-vindas, Auxílio Creche e Primeiro Dia</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <ul class="styled-list">
+                <li><strong>Onboarding:</strong> O time de Onboarding envia e-mail até <strong>1 dia útil antes</strong> da admissão com todas as orientações do 1º dia.</li>
+                <li><strong>Auxílio Creche:</strong> Benefício disponível para colaboradores CLT conforme política interna da TOTVS.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ================= ESTAGIÁRIO / APRENDIZ TAB ================= -->
+      <div class="tab-panel" id="tab-estagiario">
+        
+        <section class="faq-category" id="estagio-regras">
+          <div class="category-header">
+            <h2 class="category-title">🎓 Regras Específicas: Estágio e Jovem Aprendiz</h2>
+            <p class="category-desc">Documentos acadêmicos, menores de 18 anos, primeiro emprego, VT e contrato TCE</p>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>📘 Declaração de Matrícula e Assinatura do TCE (Instituição de Ensino)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <ul class="styled-list">
+                <li><strong>Comprovante de Escolaridade:</strong> É obrigatório anexar a <strong>Declaração de Matrícula atualizada</strong> (emitida nos últimos 30 dias pela escola ou faculdade).</li>
+                <li><strong>Assinatura do TCE:</strong> Diferente da contratação CLT, o início do estágio/aprendizagem depende da assinatura do Termo de Compromisso (TCE) pela <strong>Instituição de Ensino</strong>, além de você e da TOTVS. Sem a assinatura da escola/faculdade, a data de início não pode ser confirmada.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>🔞 Candidatos Menores de 18 Anos</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <div class="callout callout-info">
+                <span class="callout-icon">🔞</span>
+                <div>Se você tem menos de 18 anos, preencha os dados do seu <strong>responsável legal</strong> no formulário e anexe também o <strong>RG do responsável</strong> no campo adicional que abrirá após o anexo do seu próprio RG.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>💡 Primeiro Emprego (Não possuo número de PIS)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <div class="callout callout-success">
+                <span class="callout-icon">💡</span>
+                <div>Caso este seja o seu primeiro registro e você ainda não tenha número de PIS, preencha o campo do formulário com o <strong>número do seu CPF</strong> e anexe uma folha/imagem em branco para conseguir avançar no portal.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item" data-tags="vt">
+            <button class="accordion-header">
+              <span>🚌 Como funciona o Vale-Transporte (VT) para Jovem Aprendiz e Estagiário?</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>O preenchimento no portal segue o trajeto completo (ida e volta) entre sua residência e o local de trabalho/curso:</p>
+              <ul class="styled-list">
+                <li><strong>Jovem Aprendiz:</strong> Informe também o trajeto até a instituição formadora (curso teórico), caso haja deslocamento em dias específicos de capacitação previstos no contrato de aprendizagem.</li>
+                <li><strong>Estagiários:</strong> O auxílio-transporte segue as condições descritas na sua Carta Proposta / TCE.</li>
+                <li><strong>Validação:</strong> Todas as linhas e tarifas cadastradas são conferidas pela equipe de ADM de Gente antes do crédito do benefício.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>🚫 Etapas Dispensadas para Estágio e Aprendiz</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Não se preocupe se não aparecerem no seu portal: <strong>Previdência Privada</strong>, <strong>Inclusão de Dependentes</strong> e <strong>Auxílio Creche</strong> não se aplicam a contratos de estágio ou aprendizagem.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button class="accordion-header">
+              <span>🎉 Onboarding (Contato via WhatsApp)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <p>Para estagiários e aprendizes, o time de Onboarding entrará em contato via <strong>WhatsApp</strong> próximo à data de entrada para alinhar os detalhes do primeiro dia.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ================= TERCEIRO TRANSITION TAB ================= -->
+      <div class="tab-panel" id="tab-terceiro">
+        
+        <section class="faq-category" id="terceiro-desvinculo">
+          <div class="category-header">
+            <h2 class="category-title">🔄 Transição: Ex-Terceiro ou Terceiro Ativo na TOTVS</h2>
+            <p class="category-desc">Passo a passo obrigatório para desvínculo sistêmico antes da contratação direta</p>
+          </div>
+
+          <div class="accordion-item open">
+            <button class="accordion-header">
+              <span>🛠️ Como solicitar o desvínculo sistêmico (3 Passos Obrigatórios)</span>
+              <span class="chevron">▼</span>
+            </button>
+            <div class="accordion-body">
+              <div class="callout callout-warning">
+                <span class="callout-icon">⚠️</span>
+                <div>Se você atua ou atuou recentemente como terceiro na TOTVS por outra empresa e ainda não avisou seu recrutador, <strong>informe imediatamente</strong> para evitar bloqueio na criação dos seus novos acessos.</div>
+              </div>
+
+              <ol class="step-list">
+                <li>
+                  <strong>Identificação:</strong> O time de Onboarding sinalizará via WhatsApp caso identifique vínculo ativo de terceiro em seu CPF.
+                </li>
+                <li>
+                  <strong>Solicitação pelo Gestor da Empresa Terceira:</strong> Peça ao gestor da sua empresa atual/anterior que envie um e-mail para <code id="emailRmo">rmo.terceiros@totvs.com.br</code> <button class="copy-inline-btn" onclick="copyText('emailRmo', this)">Copiar E-mail</button> com o formulário de desvínculo preenchido (ou solicitando o formulário).
+                </li>
+                <li>
+                  <strong>Envio do Número do Ticket (Crucial!):</strong> Assim que o gestor abrir o chamado, ele receberá um <strong>número de ticket</strong>. Pegue esse número e envie <strong>imediatamente</strong> para o contato de Atração e Seleção da TOTVS para pedirmos prioridade máxima junto ao time de RMO/CST PMO.
+                </li>
+              </ol>
+
+              <div class="callout callout-success">
+                <span class="callout-icon">📁</span>
+                <div>
+                  <strong>Já enviou o número do ticket?</strong><br>
+                  Prossiga com a sua documentação na aba <strong><a href="#" onclick="switchTab('tab-clt'); return false;" style="color: var(--primary); font-weight:700;">Sou CLT</a></strong>.
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- NO RESULTS PLACEHOLDER FOR SEARCH -->
+      <div id="noResults" class="no-results">
+        <div class="no-results-icon">🔎</div>
+        <h3>Nenhum resultado encontrado</h3>
+        <p>Não encontramos nada com esse termo. Tente outra palavra ou fale com o recrutador responsável pelo seu processo.</p>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">TOTVS</div>
+      <p class="footer-text">
+        Guia de Pré-Admissão criado para acompanhar você do aceite da proposta ao seu primeiro dia de trabalho na maior empresa de tecnologia do Brasil.
+      </p>
+      <p style="font-size: 0.85rem; color: #64748b;">
+        Dúvidas não listadas nesta FAQ? Acione o recrutador responsável pelo seu processo seletivo.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // Copy to clipboard utility
+    function copyText(elementId, btnElement) {
+      const el = document.getElementById(elementId);
+      if (!el) return;
+      const text = el.innerText || el.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const originalText = btnElement.innerHTML;
+        btnElement.innerHTML = '✅ Copiado!';
+        btnElement.classList.add('copied');
+        setTimeout(() => {
+          btnElement.innerHTML = originalText;
+          btnElement.classList.remove('copied');
+        }, 2000);
+      });
+    }
+
+    // Checklist progress counter
+    const checkboxes = document.querySelectorAll('.prep-check');
+    const counterEl = document.getElementById('checklistCounter');
+    checkboxes.forEach(cb => {
+      cb.addEventListener('change', () => {
+        cb.closest('.check-item').classList.toggle('checked', cb.checked);
+        const total = checkboxes.length;
+        const checked = document.querySelectorAll('.prep-check:checked').length;
+        counterEl.textContent = `${checked} de ${total} prontos`;
+      });
+    });
+
+    // Tab switching logic
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const tabPanels = document.querySelectorAll('.tab-panel');
+    const dynamicToc = document.getElementById('dynamicToc');
+
+    function switchTab(tabId) {
+      tabBtns.forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tabId);
+      });
+      tabPanels.forEach(panel => {
+        panel.classList.toggle('active', panel.id === tabId);
+      });
+      buildToc();
+    }
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        switchTab(btn.dataset.tab);
+      });
+    });
+
+    // Dynamic TOC based on current visible sections
+    function buildToc() {
+      dynamicToc.innerHTML = '';
+      const activePanel = document.querySelector('.tab-panel.active');
+      if (!activePanel) return;
+
+      const categories = activePanel.querySelectorAll('.faq-category');
+      categories.forEach(cat => {
+        const titleEl = cat.querySelector('.category-title');
+        if (titleEl && cat.id && cat.style.display !== 'none') {
+          const li = document.createElement('li');
+          const a = document.createElement('a');
+          a.className = 'toc-link';
+          a.href = '#' + cat.id;
+          a.textContent = titleEl.textContent.trim();
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            const target = document.getElementById(cat.id);
+            if (target) {
+              const headerOffset = 130;
+              const elementPosition = target.getBoundingClientRect().top;
+              const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+              window.scrollTo({ top: offsetPosition, behavior: 'smooth' });
+            }
+          });
+          li.appendChild(a);
+          dynamicToc.appendChild(li);
+        }
+      });
+    }
+
+    // Accordion toggle logic
+    document.querySelectorAll('.accordion-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const item = header.parentElement;
+        item.classList.toggle('open');
+      });
+    });
+
+    // Quick Filter Pills logic
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const noResults = document.getElementById('noResults');
+    const searchInput = document.getElementById('searchInput');
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        searchInput.value = '';
+
+        const tag = pill.dataset.filter;
+        const allItems = document.querySelectorAll('.accordion-item');
+
+        if (tag === 'all') {
+          allItems.forEach(item => {
+            item.style.display = '';
+          });
+          document.querySelectorAll('.faq-category').forEach(cat => cat.style.display = '');
+          noResults.style.display = 'none';
+          buildToc();
+          return;
+        }
+
+        // Switch to CLT tab if needed when filtering specific tags
+        switchTab('tab-clt');
+
+        allItems.forEach(item => {
+          const itemTags = (item.dataset.tags || '').split(' ');
+          const match = itemTags.includes(tag);
+          item.style.display = match ? '' : 'none';
+          if (match) item.classList.add('open');
+        });
+
+        document.querySelectorAll('.faq-category').forEach(cat => {
+          const hasVisible = Array.from(cat.querySelectorAll('.accordion-item')).some(i => i.style.display !== 'none');
+          cat.style.display = hasVisible ? '' : 'none';
+        });
+        buildToc();
+      });
+    });
+
+    // Search filter across all accordions
+    searchInput.addEventListener('input', (e) => {
+      const term = e.target.value.toLowerCase().trim();
+      const allItems = document.querySelectorAll('.accordion-item');
+      let matches = 0;
+
+      filterPills.forEach(p => p.classList.toggle('active', p.dataset.filter === 'all'));
+
+      if (term === '') {
+        allItems.forEach(item => {
+          item.style.display = '';
+        });
+        document.querySelectorAll('.faq-category').forEach(cat => cat.style.display = '');
+        noResults.style.display = 'none';
+        buildToc();
+        return;
+      }
+
+      allItems.forEach(item => {
+        const text = item.textContent.toLowerCase();
+        const isMatch = text.includes(term);
+        item.style.display = isMatch ? '' : 'none';
+        if (isMatch) {
+          item.classList.add('open');
+          matches++;
+        }
+      });
+
+      document.querySelectorAll('.faq-category').forEach(cat => {
+        const hasVisible = Array.from(cat.querySelectorAll('.accordion-item')).some(i => i.style.display !== 'none');
+        cat.style.display = hasVisible ? '' : 'none';
+      });
+
+      noResults.style.display = matches === 0 ? 'block' : 'none';
+      buildToc();
+    });
+
+    // Initial TOC build
+    buildToc();
+  </script>
+</body>
+</html>
